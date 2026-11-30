@@ -1,0 +1,105 @@
+body {
+    background-color: #e8dcc4;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+.book {
+    background-color: #493326;
+    color: #f1e5cc;
+    width: 450px;
+    height: 550px;
+    margin: 80px 0;
+    padding: 20px;
+    border: 5px double #b08a4a;
+    box-shadow: 8px 8px 15px #00000040;
+    border-left: 14px solid #352419;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border-right: 1px solid #b08a4a;
+}
+
+.book h1 {
+    margin-top: 70px;
+    font-size: 35px;
+    color: #d1b477;
+}
+
+.book p {
+    font-size: 18px;
+    color: #f1e5cc;
+    margin-top: 25px;
+}
+.instruction {
+    margin-top: 30px;
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+.author {
+    margin-top: 40px;
+    font-size: 15px;
+}   
+.decoration {
+    margin-top: 20px;
+    border: 1px solid #b08a4a;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page1 {
+    background-color: #f1e5cc;
+    color: #493326;
+    width: 450px;
+    height: 550px;
+    margin: 80px 0;
+    padding: 20px;
+    border: 2px solid #b08a4a;
+    border-left: 1px solid #b08a4a;
+    box-shadow: 8px 8px 15px #00000040;
+}
+.page1 h1 {
+    color: #493326;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.page1 p {
+    text-align: center;
+    margin-top: 20px;
+}
+.open-book {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+}
+
+.page2 {
+    background-color: #f1e5cc;
+    color: #493326;
+    width: 450px;
+    height: 550px;
+    margin: 80px 0;
+    padding: 20px;
+    border: 2px solid #b08a4a;
+    box-shadow: 8px 8px 15px #00000040;
+}
+
+.book-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.book-nav a {
+    color: #493326;
+    text-decoration: none;
+    border-bottom: 1px solid #b08a4a;
+    padding-bottom: 5px;
+}
+
+.book-nav a:hover {
+    color: #b08a4a;
+}
