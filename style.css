@@ -17,6 +17,8 @@ body {
     flex-direction: column;
     position: relative;
     border-right: 1px solid #b08a4a;
+    cursor: pointer;
+    margin: 80px auto;
 }
 
 .book h1 {
@@ -69,7 +71,7 @@ body {
     margin-top: 20px;
 }
 .open-book {
-    display: flex;
+    display: none;
     justify-content: center;
     align-items: center;
     gap: 0;
