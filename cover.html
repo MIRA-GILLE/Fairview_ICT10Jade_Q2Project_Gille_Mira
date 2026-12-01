@@ -20,7 +20,7 @@
     <div class="open-book">
 
         <!-- BOOK COVER -->
-        <div class="book" onclick="openBook()">
+        <div id="book" class="book" onclick="openBook()">
             Q2 ICT PROJECT
             <h1>A Journey Through Time</h1>
             <p>Every page holds a discovery.</p>
@@ -30,7 +30,7 @@
         </div>
 
         <!-- LEFT PAGE -->
-        <div class="page1" hidden>
+        <div id="page1" class="page1 closed">
             <h1>Welcome!</h1>
             <p>Your journey through time begins here.</p>
             <p>Explore the pages and discover what lies within.</p>
@@ -41,20 +41,20 @@
         </div>
 
         <!-- RIGHT PAGE -->
-        <div class="page2" hidden>
+        <div id="page2" class="page2 closed">
             <h1>Chapter 1</h1>
             <p>Let's begin our journey through history.</p>
 
             <!-- BOOK NAVIGATION -->
-    <nav class="book-nav">
-    <a href="./FV_ICT10J_Q2Seatwork1_Gille-Mira%20copy/memberchecker.html">Homepage</a>
+            <nav class="book-nav">
+                <a href="./FV_ICT10J_Q2Seatwork1_Gille-Mira%20copy/memberchecker.html">Homepage</a>
 
-    <a href="./Fairview_ICT10Jade_Q2SkillsTest_Gille_Mira%20copy/elementchecker.html">Element Checker</a>
+                <a href="./Fairview_ICT10Jade_Q2SkillsTest_Gille_Mira%20copy/elementchecker.html">Element Checker</a>
 
-    <a href="./Fairview_ICT10J_Q2Drill2_Gille_Mira%20copy/clubmembers.html">School Club Members</a>
+                <a href="./Fairview_ICT10J_Q2Drill2_Gille_Mira%20copy/clubmembers.html">School Club Members</a>
 
-    <a href="./meetthecreator.html">Meet the Creator</a>
-</nav>
+                <a href="./meetthecreator.html">Meet the Creator</a>
+            </nav>
         </div>
 
     </div>
@@ -62,9 +62,10 @@
     <!-- OPEN BOOK SCRIPT -->
     <script>
         function openBook() {
-            document.querySelector(".book").hidden = true;
-            document.querySelector(".page1").hidden = false;
-            document.querySelector(".page2").hidden = false;
+            document.getElementById("book").style.display = "none";
+
+            document.getElementById("page1").classList.remove("closed");
+            document.getElementById("page2").classList.remove("closed");
         }
     </script>
 
